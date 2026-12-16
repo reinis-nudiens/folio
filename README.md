@@ -2,6 +2,8 @@
 
 Folio is a native spreadsheet editor for macOS 14 and later. It runs on Apple silicon and Intel Macs. Workbook editing and calculation run on the Mac.
 
+![Folio’s Studio budget workbook with an active formula, recent downloads, and Google Sheets in the sidebar](docs/screenshots/workbook.png)
+
 ## Install
 
 1. On a Mac with Xcode installed, run `./scripts/package.sh` from the repository root.
@@ -15,6 +17,10 @@ To open spreadsheets in Folio from Finder, move the app to Applications and choo
 The workspace is saved automatically in `~/Library/Application Support/Folio/Library.json`. The build is ad hoc signed for local use.
 
 ## Connect Google Sheets
+
+![Folio’s Google Sheets sidebar showing sample shared workbooks and local edits ready to sync](docs/screenshots/google-sheets.png)
+
+The screenshots use sample workbooks and Google Sheets listings.
 
 1. In a Google Cloud project, enable the Google Sheets API and Google Drive API. Configure the OAuth consent screen with the `spreadsheets` and `drive.metadata.readonly` scopes. Add your Google account to the test users if the OAuth app is in testing mode.
 2. Create an OAuth client of type **Desktop app** and download its JSON.
