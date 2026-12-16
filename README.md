@@ -45,6 +45,14 @@ Folio retains a local copy and pending edits while offline. Sync sends only chan
 
 Folio supports up to 10,000 rows and 256 columns per sheet. Excel interchange covers cell values, formulas, and basic formatting. Charts, pivots, macros, and advanced Excel layouts fall outside this release. Google Sheets connections sync cell values and formulas. Google calculates unsupported formulas when the workbook syncs.
 
+## Developer Mode preview
+
+These captures show real output from the local Developer Mode build of `folio-cli`, using sample workbooks.
+
+![Folio CLI help and sheet names from a sample workbook](docs/screenshots/cli-commands.png)
+
+![Folio CLI showing calculated values in selected ranges from a Folio workbook and a CSV](docs/screenshots/cli-workbooks.png)
+
 ## Build and test
 
 ```sh
